@@ -1,0 +1,31 @@
+{
+  "eda": {
+    "n_rows": 58725,
+    "n_cols": 4,
+    "n_classes": 2,
+    "missing_values": 0,
+    "class_distribution": {
+      "0": 56516,
+      "1": 2209
+    }
+  },
+  "evaluation": {
+    "best_model": "IsolationForest",
+    "models": {
+      "IsolationForest": {
+        "accuracy": 0.957,
+        "precision": 0.211,
+        "recall": 0.052,
+        "f1": 0.0835,
+        "roc_auc": 0.9925
+      },
+      "LocalOutlierFactor": {
+        "accuracy": 0.9209,
+        "precision": 0.0397,
+        "recall": 0.0475,
+        "f1": 0.0433,
+        "roc_auc": 0.2932
+      }
+    }
+  }
+}
